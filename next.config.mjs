@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export', // 添加这行
-  trailingSlash: true, // 添加这行
+  output: 'export',  // Enable static export for Cloudflare Pages deployment
+  trailingSlash: true,  // Add trailing slash for better static hosting compatibility
   eslint: {
     ignoreDuringBuilds: true,
   },
